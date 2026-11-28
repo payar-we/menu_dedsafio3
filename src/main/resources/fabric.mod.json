@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "axiomsafio",
+  "version": "${version}",
+  "name": "Axiomsafio Menu",
+  "description": "Menu principal personalizado de AXIOMSAFIO con fondo en video.",
+  "authors": ["Axiom Studio"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "mixins": ["hexasafio.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
